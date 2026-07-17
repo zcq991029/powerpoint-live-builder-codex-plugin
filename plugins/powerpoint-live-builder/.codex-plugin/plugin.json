@@ -1,0 +1,18 @@
+{
+  "name": "powerpoint-live-builder",
+  "version": "1.0.0",
+  "description": "Create learner-centered editable teaching PowerPoint decks with lesson structure, AI illustrations, seamless image blending, classroom animations, and optional live blank-to-finished demonstrations.",
+  "author": {
+    "name": "PowerPoint Live Builder Contributors"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "教学备课 PowerPoint 生成与展示",
+    "shortDescription": "生成通用备课教学 PPT、课堂动画及按需现场搭建展示。",
+    "longDescription": "面向各学科备课与课堂教学，提供教学目标、学情与知识点组织、可编辑 PowerPoint 生成、AI 教学插图、像素取色与边缘融合、逐元素课堂动画，以及 macOS AppleScript 和 Windows COM 的现场搭建展示流程。",
+    "developerName": "PowerPoint Live Builder Contributors",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": "Use $powerpoint-live-builder to prepare a learner-centered animated teaching PowerPoint; only demonstrate the live build when I explicitly ask."
+  }
+}
